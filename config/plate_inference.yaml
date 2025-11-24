@@ -1,0 +1,31 @@
+model:
+  weights: models/yolo11s_ft.onnx
+  confidence: 0.35
+  iou: 0.45
+  image_size: 512
+  device: cpu
+  classes: null
+source:
+  input: input video/video.mp4  # file path, RTSP/HTTP URL, or camera index (e.g. 0)
+  stride: 1  # run the detector on every Nth frame
+  max_frames: null  # stop early after N frames; leave null to run the whole stream
+output:
+  save_video: true
+  video_path: outputs/inference/annotated.mp4
+  video_codec: mp4v
+  video_fps: null
+  save_json: true
+  json_path: outputs/inference/detections.json
+  save_frames: false
+  frames_dir: outputs/inference/frames
+  show_live: true
+  window_name: Plate Detector
+  close_on_key: q
+visuals:
+  box_color: [0, 255, 0]
+  text_color: [0, 0, 0]
+  text_bg_color: [0, 255, 0]
+  font_scale: 0.6
+  thickness: 2
+logging:
+  print_every: 25  # how often to log frame progress to the console

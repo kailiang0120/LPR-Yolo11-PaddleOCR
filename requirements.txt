@@ -1,0 +1,33 @@
+# pip install -r requirements.txt --no-deps
+
+torch==2.9.1
+torchvision==0.24.1
+torchaudio==2.9.1
+
+# If you need a GPU-specific Torch build, swap the torch/torchvision/torchaudio
+# wheels for the CUDA variant that matches your driver (see pytorch.org/get-started).
+# pip install torch==2.9.1+cu126 torchvision==0.24.1+cu126 torchaudio==2.9.1+cu126 --extra-index-url https://download.pytorch.org/whl/cu126
+
+# torch==2.9.1+cu126
+# torchvision==0.24.1+cu126
+# torchaudio==2.9.1+cu126
+# --f https://download.pytorch.org/whl/cu126
+
+numpy==1.26.4
+pandas==2.2.2
+pillow==11.3.0
+matplotlib==3.8.0
+
+opencv-contrib-python==4.10.0.84
+opencv-python==4.10.0.84
+ultralytics==8.3.35
+onnx==1.19.1
+onnxruntime==1.23.2
+
+PyYAML==6.0.2
+typer==0.12.5
+click==8.1.7
+
+#paddlepaddle-gpu==3.2.0 -i https://www.paddlepaddle.org.cn/packages/stable/cu126/ (Install seperately as per README.md)
+paddleocr==3.3.2
+paddlex==3.3.9
